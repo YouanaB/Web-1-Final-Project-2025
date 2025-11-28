@@ -3,10 +3,10 @@ web 1 final project at JAC
 
 # Project Name: My Disney World
 
+> December 2025
+
 ## Chosen Option For Project:
 - For the creative spirits: You can call any API you want and design an interface around it.
-
-> December 2025
 
 Project bio
 
