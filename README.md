@@ -7,8 +7,7 @@ web 1 final project at JAC
 
 Project bio
 
-**👉 Live Site: N/A** 
-**I got approved for the GitHub Education pro version, but to deploy a live page, I must wait for 72 hours until I have the version**
+**👉 Live Site: N/A, I got approved for the GitHub Education pro version, but to deploy a live page, I must wait for 72 hours until I have the version.**
 
 ## Resources 🔗
 
