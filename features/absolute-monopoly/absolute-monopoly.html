@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Absolute Monopoly</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="absolute-monopoly.css" />
+    <script defer src="./absolute-monopoly.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="header-title">Absolute Monopoly</h1>
+      <button id="previous-page" class="previous-page">Go Back</button>
+    </header>
+
+    <main class="main-layout">
+      <!-- LEFT: PLAYER PANEL -->
+      <aside class="player-panel">
+        <div class="player-avatar">
+          <div class="player-avatar-head"></div>
+          <div class="player-avatar-body"></div>
+        </div>
+
+        <h2 class="player-name">Player 1 Name</h2>
+
+        <section class="player-stats">
+          <h3 class="section-heading">Stats</h3>
+          <ul class="stats-list">
+            <li class="resilience">………………</li>
+            <li class="exhaustion">………………</li>
+            <li class="defense">………………</li>
+          </ul>
+        </section>
+
+        <section class="player-items">
+          <h3 class="section-heading">Items</h3>
+          <p class="items-display">Pens</p>
+        </section>
+      </aside>
+
+      <!-- CENTER: CONTROLS -->
+      <section class="game-controls">
+        <button class="make-button" type="button">Make Item</button>
+
+        <!-- BUSINESS SECTION -->
+        <section class="business-section">
+          <h3 class="control-heading">Business</h3>
+
+          <div class="control-row">
+            <span>Available Funds:</span>
+            <span class="text-mono funds-text">$____</span>
+          </div>
+
+          <div class="control-row">
+            <span>Unsold Inventory:</span>
+            <span class="text-mono inventory-text">____</span>
+          </div>
+
+          <div class="control-row">
+            <span>Public Demand:</span>
+            <span class="text-mono demand-text">__%</span>
+          </div>
+
+          <div class="control-row">
+            <span>Price per Item:</span>
+            <span class="price-buttons">
+              <button class="price-button-decrease">−</button>
+              <button class="price-button-increase">+</button>
+            </span>
+          </div>
+        </section>
+
+        <!-- MANUFACTURING SECTION -->
+        <section class="manufacturing-section">
+          <h3 class="control-heading">Manufacturing</h3>
+
+          <div class="control-row">
+            <span>Items per Second:</span>
+            <span class="text-mono itemspersec-text">____</span>
+          </div>
+
+          <div class="control-row">
+            <span>Remaining Raw Material:</span>
+            <span class="text-mono raw-text">____</span>
+          </div>
+
+          <div class="control-actions">
+            <button class="purchase-button-raw">Purchase ($____)</button>
+          </div>
+
+          <div class="control-row">
+            <span>Factories:</span>
+            <span class="text-mono factories-text">____</span>
+          </div>
+
+          <div class="control-actions">
+            <button class="purchase-button-factories">Purchase ($____)</button>
+          </div>
+        </section>
+      </section>
+
+      <!-- RIGHT: NPC & SPEECH -->
+      <aside class="npc-panel">
+        <div class="npc-speech">PLAY THE GAME</div>
+
+        <div class="npc-character">
+          <div class="npc-head"></div>
+          <div class="npc-body"></div>
+          <div class="npc-name">YOUR <br />NPC</div>
+        </div>
+      </aside>
+    </main>
+  </body>
+</html>

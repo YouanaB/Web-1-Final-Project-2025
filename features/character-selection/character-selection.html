@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Universal Paperclips</title>
+    <link rel="stylesheet" href="character-selection.css" />
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <script defer type="module" src="./character-selection.js"></script>
+  </head>
+  <body>
+    <!-- Top bar -->
+
+    <form
+      id="characters-form"
+      action="../absolute-monopoly/absolute-monopoly.html"
+      method="post"
+    >
+      <div id="topbar">
+              <button id="previous-page" class="previous-page">Go Back</button>
+
+        <div class="brand-section">
+          <h1 class="game-logo">Player Selection<span>🔎</span></h1>
+          <div class="game-mode">Pick Your Favorite Person ✨</div>
+        </div>
+
+        <div class="page-banner">
+          <h2>Choose Your Fighter !🥷</h2>
+        </div>
+      </div>
+
+      <div id="screen">
+        <!-- CHARACTER ROSTER -->
+        <div id="roster">
+          <div class="character-grid" id="character-grid"></div>
+        </div>
+      </div>      
+
+        <!-- <input type="button" name="player1" class="slot p1" value="P1" />-->
+        <!-- PLAYER PANELS -->
+        <div id="panels">
+          <div class="player-one-slot">
+            <input
+              type="button"
+              name="player1"
+              class="player-one-slot-button"
+              value="P1"
+            />
+            <div class="slot-frame">
+              <div class="slot-label">PLAYER 1</div>
+              <div id="player1-fields">
+                <h3>
+                  Please fill the player's initial resilience,exhaustion &
+                  defense values:
+                </h3>
+                <label for="player1-resilience" class="active-player"
+                  >Resilience:</label
+                >
+                <input
+                  id="player1-resilience"
+                  type="number"
+                  name="resilience"
+                />
+                <p id="Resilience-error" class="Player-validation-error">
+                  A valid resilience value must be entered! The value must be
+                  greater than 0!
+                </p>
+
+                <label for="player1-exhaustion" class="active-player"
+                  >Exhaustion:</label
+                >
+                <input
+                  id="player1-exhaustion"
+                  type="number"
+                  name="Exhaustion"
+                />
+                <p id="Exhaustion-error" class="Player-validation-error">
+                  A valid exhaustion value must be entered! The value must be
+                  greater than 0!
+                </p>
+
+                <label for="player1-defense" class="active-player"
+                  >Defense:</label
+                >
+                <input id="player1-defense" type="number" name="Defense" />
+                <p id="Defense-error" class="Player-validation-error">
+                  A valid defense value must be entered! The value must be
+                  greater than 0!
+                </p>
+              </div>
+              <div class="slot-status"></div>
+              <div class="slot-selection"></div>
+            </div>
+          </div>
+
+          <div class="player-two-slot">
+            <input
+              type="button"
+              name="player2"
+              class="player-two-slot-button"
+              value="P2"
+            />
+            <div class="slot-frame">
+              <div class="slot-label">GUEST</div>
+
+              <div id="guest-fields">
+                <h3>Please fill out the guest player details</h3>
+
+                <label for="guest-name" class="active-guest">Name:</label>
+                <input id="guest-name" type="text" name="Name" />
+                <p id="Name-error" class="field-validation-error">
+                  A name must be entered for guest player!
+                </p>
+
+                <label for="guest-age" class="active-guest">Age:</label>
+                <input id="guest-age" type="number" name="Age" />
+                <p id="Age-error" class="field-validation-error">
+                  A valid age must be entered! You must be a positive value and
+                  above 16 years old in order to play the game!
+                </p>
+
+                <label for="guest-resilience" class="active-guest"
+                  >Resilience:</label
+                >
+                <input id="guest-resilience" type="number" name="resilience" />
+                <p id="guest-resilience-error" class="field-validation-error">
+                  A valid resilience value must be entered! The value must be
+                  greater than 0!
+                </p>
+
+                <label for="guest-exhaustion" class="active-guest"
+                  >Exhaustion:</label
+                >
+                <input id="guest-exhaustion" type="number" name="Exhaustion" />
+                <p id="guest-exhaustion-error" class="field-validation-error">
+                  A valid exhaustion value must be entered! The value must be
+                  greater than 0!
+                </p>
+
+                <label for="guest-defense" class="active-guest">Defense:</label>
+                <input id="guest-defense" type="number" name="Defense" />
+                <p id="guest-defense-error" class="field-validation-error">
+                  A valid defense value must be entered! The value must be
+                  greater than 0!
+                </p>
+              </div>
+
+              <div class="slot-status"></div>
+              <div class="slot-selection"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="error"></p>
+      <!-- GO BUTTON -->
+      <div id="go-wrap">
+        <button id="go" input type="submit">GO!</button>
+      </div>
+    </form>
+  </body>
+</html>

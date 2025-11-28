@@ -1,0 +1,20 @@
+{
+  "type": "module",
+  "name": "web-1-assignment1",
+  "version": "1.0.0",
+  "description": "Assignment 1 - Web programming I - Fall 2025",
+  "main": "players.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Poggie-Teaching-Web-At-JAC/01-ready-player-one-YouanaB.git"
+  },
+  "author": "Youana Beshay",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Poggie-Teaching-Web-At-JAC/01-ready-player-one-YouanaB/issues"
+  },
+  "homepage": "https://github.com/Poggie-Teaching-Web-At-JAC/01-ready-player-one-YouanaB#readme"
+}

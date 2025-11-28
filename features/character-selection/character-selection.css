@@ -1,0 +1,327 @@
+/* ====== General ====== */
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #ffd6ec;
+  color: #5e2e54;
+}
+
+/* ====== Top Bar ====== */
+#topbar {
+  display: flex;
+  align-items: center; /* vertically center all items */
+  justify-content: space-between; /* space between left, center, right */
+  padding: 15px 30px;
+  background: #fff; /* top bar background */
+  border-bottom: 2px solid #e0d7ed;
+  box-shadow: 0 4px 12px rgba(94, 46, 84, 0.1);
+  gap: 20px;
+}
+
+/* Go Back Button on left */
+.previous-page {
+  background: linear-gradient(135deg, #e58be9, #9b59b6);
+  color: black;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.previous-page:hover {
+  background: linear-gradient(135deg, #c266c4, #7d3c98);
+  transform: scale(1.05);
+}
+
+/* Left: Logo + Subtitle stacked */
+.brand-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Logo styled as angled capsule */
+.game-logo {
+  margin: 0;
+  display: inline-block;
+  background: #f6c3e3;
+  border: 2px solid #fff;
+  padding: 8px 24px;
+  font-weight: 900;
+  font-size: 28px;
+  color: #5e2e54;
+  box-shadow: 0 4px 12px rgba(94, 46, 84, 0.2);
+  clip-path: polygon(6% 0, 94% 0, 100% 50%, 94% 100%, 6% 100%, 0 50%);
+}
+
+/* Subtitle sits under the logo */
+.game-mode {
+  margin-top: 6px;
+  opacity: 0.85;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: right;
+}
+
+/* Center: Page Banner */
+.page-banner {
+  background: #f6c3e3;
+  border: 2px solid #fff;
+  padding: 8px 40px;
+  box-shadow: 0 4px 12px rgba(94, 46, 84, 0.2);
+  clip-path: polygon(8% 0, 92% 0, 100% 50%, 92% 100%, 8% 100%, 0 50%);
+  text-align: center;
+  flex: 1; /* center banner expands to fill space */
+}
+
+.page-banner h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+  color: #5e2e54;
+}
+
+/* ====== Roster Grid ====== */
+#roster {
+  background: rgba(255, 255, 255, 0.3);
+  border: 2px solid #fff;
+  border-radius: 12px;
+  padding: 12px;
+  margin: 20px auto;
+  max-width: 1100px;
+  box-shadow: 0 8px 20px rgba(94, 46, 84, 0.18);
+}
+
+#roster .character-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 72px);
+  gap: 10px;
+  justify-content: center;
+}
+
+/* ====== Character Cards ====== */
+.character-card {
+  background: #f7e2f1;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+.character-card:hover {
+  transform: scale(1.08);
+  border-color: #ff80c0;
+  box-shadow: 0 6px 18px rgba(255, 128, 192, 0.4);
+  cursor: pointer;
+}
+
+.character-card.selected {
+  transform: scale(1.1);
+  border: 3px solid #ff5db8;
+  box-shadow: 0 8px 24px rgba(255, 93, 184, 0.5);
+  background: #ffe2f3;
+}
+
+.character-card .character-image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #f4cfe3, #eeb7d6);
+}
+
+.character-card .character-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 8px 8px 0 0;
+}
+
+.character-name {
+  background: #e8b6d6;
+  border-top: 2px solid #fff;
+  text-align: center;
+  font-size: 12px;
+  font-weight: bold;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ====== Panels ====== */
+#panels {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px;
+  margin: 20px auto;
+  max-width: 900px;
+}
+
+.player-one-slot,
+.player-two-slot {
+  position: relative;
+  width: 320px;
+  padding-top: 14px;
+}
+
+.slot-badge {
+  position: absolute;
+  top: -6px;
+  left: 14px;
+  background: #b57bd6;
+  color: #fff;
+  font-weight: bold;
+  padding: 4px 10px;
+  border: 2px solid #fff;
+  border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(94, 46, 84, 0.2);
+}
+
+.player-one-slot .slot-badge {
+  background: #f48bb4;
+}
+
+.player-two-slot .slot-badge {
+  background: #c7a1f7;
+}
+
+.slot-frame {
+  background: #f7e2f1;
+  border: 2px solid #fff;
+  border-radius: 12px;
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.player-one-slot .slot-frame {
+  background: #f7a1c7;
+}
+
+.player-two-slot .slot-frame {
+  background: #c7a1f7;
+}
+
+.slot-label {
+  margin: 10px;
+  background: #ffe66c;
+  color: #6a3a5d;
+  padding: 2px 8px;
+  border: 2px solid #fff;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.slot-status {
+  flex: 1;
+  background: radial-gradient(circle, rgba(0, 0, 0, 0.1) 20%, transparent 21%) 0
+    0/28px 28px;
+}
+
+.slot-selection {
+  height: 30px;
+  margin: 10px;
+  background: #6f418d;
+  border: 3px solid #f7e2f1;
+  border-radius: 6px;
+}
+
+/* ====== GO button ====== */
+#go-wrap {
+  text-align: right;
+  margin: 20px;
+}
+
+#go {
+  font-size: 24px;
+  font-weight: bold;
+  padding: 8px 20px;
+  color: #7a2f62;
+  background: #ffb1d6;
+  border: 3px solid #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(94, 46, 84, 0.2);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#go:hover {
+  background: #ff94cb;
+  transform: scale(1.05);
+}
+
+/* ====== Error Messages ====== */
+.field-validation-error {
+  display: none;
+  color: #b30000;
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-top: 4px;
+}
+
+.error {
+  color: #b30000;
+  font-weight: bold;
+}
+
+/* ====== Guest Fields Layout ====== */
+#guest-fields {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 10px;
+}
+
+#guest-fields label {
+  font-weight: 600;
+}
+
+#guest-fields input[type="text"],
+#guest-fields input[type="number"] {
+  width: 80%;
+  padding: 4px;
+  border: 2px solid #fff;
+  border-radius: 6px;
+  background: #f7e2f1;
+  color: #5e2e54;
+}
+
+.Player-validation-error {
+  display: none;
+  color: #b30000;
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-top: 4px;
+}
+
+#player1-fields input[type="number"] {
+  width: 80%;
+  padding: 4px;
+  border: 2px solid #fff;
+  border-radius: 6px;
+  background: #f7e2f1;
+  color: #5e2e54;
+}
+
+#player1-fields label {
+  font-weight: 600;
+}
+
+#player1-fields {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 10px;
+}
