@@ -7,7 +7,8 @@ web 1 final project at JAC
 
 Project bio
 
-**👉 Live Site:** 
+**👉 Live Site:** N/A
+**I got approved for the GitHub Education pro version, but to deploy a live page, I must wait for 72 hours until I have the version**
 
 ## Resources 🔗
 
@@ -21,4 +22,5 @@ Design Plans:
 
 Additional Resources:
 
-- Provide a list of resources with their links
+- [Link to my inspirational Disney World pictures](https://ca.pinterest.com/search/pins/?q=disney&rs=typed)
+- [Link to Disney API Documentation](https://disneyapi.dev/docs/)
