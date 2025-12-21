@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #e6c2f5;
+  font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
+}
+
+/* Player info */
+.player-info {
+  position: absolute;
+  top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+
+.player-info.left {
+  left: 20px;
+}
+
+.player-info.right {
+  right: 20px;
+}
+
+.player-circle {
+  width: 40px;
+  height: 40px;
+  background-color: #8a5bd6;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Main game container */
+.game-container {
+  background-color: white;
+  width: 700px;
+  margin: 80px auto;
+  padding: 40px;
+  border-radius: 8px;
+}
+
+/* Title */
+.game-container h1 {
+  text-align: center;
+  color: #c2185b;
+  margin-bottom: 40px;
+}
+
+/* Image section */
+.image-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.label {
+  font-size: 20px;
+}
+
+/* Image placeholder */
+.image-placeholder {
+  width: 180px;
+  height: 220px;
+  background-color: #d9d9d9;
+}
+
+/* Guess section */
+.guess-section {
+  margin-top: 20px;
+}
+
+.answers {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.answer-btn {
+  width: 140px;
+  height: 35px;
+  background-color: #d9d9d9;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.answer-btn:hover {
+  background-color: #bfbfbf;
+}
