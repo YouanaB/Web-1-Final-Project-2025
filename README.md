@@ -5,9 +5,12 @@ web 1 final project at JAC
 
 > December 2025
 
+## Chosen Option For Project:
+- For the creative spirits: You can call any API you want and design an interface around it.
+
 Project bio
 
-**👉 Live Site:** 
+**👉 Live Site:** https://youanab.github.io/Web-1-Final-Project-2025/
 
 ## Resources 🔗
 
@@ -21,4 +24,5 @@ Design Plans:
 
 Additional Resources:
 
-- Provide a list of resources with their links
+- [Link to my inspirational Disney World pictures](https://ca.pinterest.com/search/pins/?q=disney&rs=typed)
+- [Link to Disney API Documentation](https://disneyapi.dev/docs/)
