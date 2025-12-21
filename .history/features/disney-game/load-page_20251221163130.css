@@ -1,0 +1,59 @@
+/* Page background */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #c58abf; /* light purple */
+  font-family: "Comic Sans MS", "Segoe UI", sans-serif;
+}
+
+/* Title box */
+.title-container {
+  width: 90%;
+  margin: 20px auto;
+  padding: 15px 0;
+  text-align: center;
+  border: 1px solid #555;
+  background-color: #cfa1c9;
+}
+
+.title-container h1 {
+  margin: 0;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+/* Image section */
+.image-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.image-container img {
+  width: 75%;
+  max-width: 900px;
+  border: 2px solid #6a3d6a;
+}
+
+/* Button area */
+.button-area {
+  position: absolute;
+  right: 40px;
+  bottom: 40px;
+  text-align: center;
+}
+
+/* Button */
+.start-btn {
+  background-color: #8f8fd3;
+  color: black;
+  border: none;
+  padding: 15px 25px;
+  font-size: 18px;
+  cursor: pointer;
+  font-family: "Comic Sans MS", "Segoe UI", sans-serif;
+}
+
+.start-btn:hover {
+  background-color: #7a7ac2;
+}
