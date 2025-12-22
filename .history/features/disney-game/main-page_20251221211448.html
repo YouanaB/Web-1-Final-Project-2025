@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Disney Character Guessing Game</title>
+
+    <link rel="stylesheet" href="./main-page.css" />
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+
+    <script defer type="module" src="./main-page.js"></script>
+  </head>
+
+  <body>
+    <!-- PLAYER 1 -->
+    <div class="player-wrapper left">
+      <div class="player-info">
+        <span>Player 1</span>
+        <div class="player-circle">P1</div>
+      </div>
+
+      <!-- Player 1 Panel -->
+      <div class="slot-frame character-card">
+        <div class="slot-label">PLAYER 1</div>
+
+        <div class="character-image">
+          <img id="p1Image" src="" alt="Player 1 Character" />
+        </div>
+
+        <div class="character-name">Name: <span id="p1Name"></span></div>
+        <div class="character-name">
+          Total Points: <span id="player1Points">0</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PLAYER 2 -->
+    <div class="player-wrapper right">
+      <div class="player-info">
+        <span>Player 2</span>
+        <div class="player-circle">P2</div>
+      </div>
+
+      <!-- Player 2 Panel -->
+      <div class="slot-frame character-card">
+        <div class="slot-label">PLAYER 2</div>
+
+        <div class="character-image">
+          <img id="p2Image" src="" alt="Player 2 Character" />
+        </div>
+
+        <div class="character-name">Name: <span id="p2Name"></span></div>
+        <div class="character-name">
+          Total Points: <span id="player2Points">0</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN GAME -->
+    <div class="game-container">
+      <h1>
+        Start playing the Disney<br />
+        Character Guessing Game!
+      </h1>
+
+      <div class="image-section">
+        <p class="label image-label">Character Image 📸🖼️:</p>
+        <div id="image-placeholder" class="image-placeholder"></div>
+      </div>
+
+      <div class="guess-section">
+        <p class="label">Guess the character 🎭🍿:</p>
+        <div class="answers">
+          <button class="answer-btn"></button>
+          <button class="answer-btn"></button>
+          <button class="answer-btn"></button>
+          <button class="answer-btn"></button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

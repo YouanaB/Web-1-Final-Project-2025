@@ -16,50 +16,64 @@
   </head>
 
   <body>
-    <!-- Player 1 -->
-    <div class="player-info left">
-      <span>Player 1</span>
+    <!-- PLAYER 1 -->
+    <div class="player-wrapper left">
+      <div class="player-label">Player 1</div>
       <div class="player-circle">P1</div>
 
-      <!-- Total Points Box -->
-      <div class="points-box">
-        <span class="points-label">Total Points</span>
-        <span class="points-value" id="player1Points">0</span>
+      <!-- Player 1 Panel -->
+      <div class="slot-frame character-card">
+        <div class="slot-label">PLAYER 1</div>
+
+        <div class="character-image">
+          <img id="p1Image" src="" alt="Player 1 Character" />
+        </div>
+
+        <div class="character-name">
+          Name: <input type="text" id="p1Name" placeholder="Enter Name" />
+        </div>
+        <div class="character-name">
+          Total Points: <span id="player1Points">0</span>
+        </div>
       </div>
     </div>
 
-    <!-- Player 2 -->
-    <div class="player-info right">
-      <span>Player 2</span>
+    <!-- PLAYER 2 -->
+    <div class="player-wrapper right">
+      <div class="player-label">Player 2</div>
       <div class="player-circle">P2</div>
 
-      <!-- Total Points Box -->
-      <div class="points-box">
-        <span class="points-label">Total Points</span>
-        <span class="points-value" id="player2Points">0</span>
+      <!-- Player 2 Panel -->
+      <div class="slot-frame character-card">
+        <div class="slot-label">PLAYER 2</div>
+
+        <div class="character-image">
+          <img id="p2Image" src="" alt="Player 2 Character" />
+        </div>
+
+        <div class="character-name">
+          Name: <input type="text" id="p2Name" placeholder="Enter Name" />
+        </div>
+        <div class="character-name">
+          Total Points: <span id="player2Points">0</span>
+        </div>
       </div>
     </div>
 
-    <!-- Main Game Box -->
+    <!-- MAIN GAME -->
     <div class="game-container">
       <h1>
         Start playing the Disney<br />
         Character Guessing Game!
       </h1>
 
-      <!-- Character Image Section -->
       <div class="image-section">
         <p class="label image-label">Character Image 📸🖼️:</p>
-
-        <div id="image-placeholder" class="image-placeholder">
-          <!-- Image from API will appear here -->
-        </div>
+        <div id="image-placeholder" class="image-placeholder"></div>
       </div>
 
-      <!-- Guess Section -->
       <div class="guess-section">
         <p class="label">Guess the character 🎭🍿:</p>
-
         <div class="answers">
           <button class="answer-btn"></button>
           <button class="answer-btn"></button>
