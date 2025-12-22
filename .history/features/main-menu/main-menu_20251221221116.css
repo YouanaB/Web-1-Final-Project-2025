@@ -1,0 +1,174 @@
+/* COVER STYLES */
+.cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.coverContainer {
+  width: 100vw;
+  height: 100vh;
+  background-image: url("./assets/EntryMap.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin: 0;
+  position: relative;
+}
+
+/* HEADINGS */
+h1 {
+  text-align: center;
+  font-size: 50px;
+}
+
+p {
+  text-align: center;
+  color: black;
+  font-weight: bolder;
+  font-size: 30px;
+}
+
+.link {
+  color: white;
+  text-align: center;
+  display: block;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* PLAYER WRAPPERS */
+#player-wrapper-1,
+#player-wrapper-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 300px;
+  background-color: #f9f9f9;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* FLOAT LEFT AND RIGHT */
+#player-wrapper-1 {
+  float: left;
+}
+
+#player-wrapper-2 {
+  float: right;
+}
+
+/* PLAYER LABELS AND CIRCLES */
+#player-label-1,
+#player-label-2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+#player-circle-1,
+#player-circle-2 {
+  width: 50px;
+  height: 50px;
+  background-color: #4caf50;
+  color: white;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+/* CHARACTER CARDS */
+#player-panel-1,
+#player-panel-2 {
+  width: 100%;
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 350px; /* makes box longer */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* CHARACTER IMAGES */
+#character-image-1,
+#character-image-2 {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 15px;
+}
+
+#p1Image,
+#p2Image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+/* CHARACTER NAMES AND POINTS */
+#p1Name,
+#p2Name {
+  width: 80%;
+  padding: 5px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+}
+
+#player1Points,
+#player2Points {
+  font-weight: bold;
+  font-size: 18px;
+  display: block;
+  margin-top: 5px;
+}
+
+/* MAIN GAME SECTION */
+.game-container {
+  width: 60%;
+  margin: 0 auto;
+  text-align: center;
+  clear: both;
+}
+
+#image-placeholder {
+  width: 300px;
+  height: 300px;
+  margin: 0 auto;
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ANSWER BUTTONS */
+.answers {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.answer-btn {
+  padding: 10px 20px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: #4caf50;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+
+.answer-btn:hover {
+  background-color: #45a049;
+}

@@ -1,0 +1,27 @@
+"use strict";
+import { fetchDisneyCharacters } from "../../services/disney-character-api.js";
+
+const characterID = [112];
+
+function renderCharacter(fetchedCharacter) {
+  const character = fetchedCharacter.data;
+  return `<div class="image-placeholder">
+          <img src="${character.imageUrl}" alt="${character.name}" />
+        </div>`;
+}
+
+function renderPage() {
+  characterID.forEach((disneyCharacter) => {
+    fetchDisneyCharacters(disneyCharacter).then((fetchedCharacter) => {
+      const html = renderCharacter(fetchedCharacter);
+      $("#image-placeholder").append(html);
+    });
+  });
+}
+
+function playerHandling() {
+  const chosenPlayer1 = localStorage.getItem$(".player-label-1");
+  const chosenPlayer2 = $(".player-label-2");
+
+  const player1 = 
+}

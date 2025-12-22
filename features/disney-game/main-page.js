@@ -1,7 +1,8 @@
 "use strict";
 import { fetchDisneyCharacters } from "../../services/disney-character-api.js";
 
-const characterID = [112];
+//Only fetching 10 characters image
+const characterID = [112, 16, 18, 45, 7, 12, 36, 139, 152, 181];
 
 function renderCharacter(fetchedCharacter) {
   const character = fetchedCharacter.data;
@@ -15,8 +16,48 @@ function renderPage() {
     fetchDisneyCharacters(disneyCharacter).then((fetchedCharacter) => {
       const html = renderCharacter(fetchedCharacter);
       $("#image-placeholder").append(html);
+      playerHandling();
     });
   });
 }
 
-renderPage();
+function playerHandling() {
+  //Storing the players
+  const chosenPlayer1 = localStorage.getItem("player1");
+  const chosenPlayer2 = localStorage.getItem("player2");
+
+  //Grabbing the players
+  const player1 = $("#p1Name");
+  const player2 = $("#p2Name");
+
+  if (chosenPlayer1) {
+    player1.val(chosenPlayer1);
+  }
+
+  if (chosenPlayer2) {
+    player2.val(chosenPlayer2);
+  }
+
+  let currentSelector = "P1";
+
+  if (chosenPlayer1 && !chosenPlayer2) {
+    currentSelector = "P2";
+  }
+
+  //Grabbing the players panel for identifying which player's turn is it
+  const player1Panel = $("#player-panel-1");
+  const player2Panel = $("#player-panel-2");
+
+  if (currentSelector == "P1") {
+    player1Panel.css("border", "3px solid #ff5db8");
+    player2Panel.css("border", "1px solid gray");
+  } else {
+    player2Panel.css("border", "3px solid #ff5db8");
+    player1Panel.css("border", "1px solid gray");
+  }
+}
+
+//renderPage();
+
+//Resource:
+//https://dev.to/sulaimonolaniran/building-a-simple-quiz-with-html-css-and-javascript-4elp

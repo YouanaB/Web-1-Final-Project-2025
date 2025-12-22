@@ -1,0 +1,55 @@
+"use strict";
+import { fetchDisneyCharacters } from "../../services/disney-character-api.js";
+
+const characterID = [112];
+
+function renderCharacter(fetchedCharacter) {
+  const character = fetchedCharacter.data;
+  return `<div class="image-placeholder">
+          <img src="${character.imageUrl}" alt="${character.name}" />
+        </div>`;
+}
+
+function renderPage() {
+  characterID.forEach((disneyCharacter) => {
+    fetchDisneyCharacters(disneyCharacter).then((fetchedCharacter) => {
+      const html = renderCharacter(fetchedCharacter);
+      $("#image-placeholder").append(html);
+    });
+  });
+}
+renderPage();
+
+function playerHandling() {
+  //Storing the players
+  const chosenPlayer1 = localStorage.getItem("player1");
+  const chosenPlayer2 = localStorage.getItem("player2");
+
+  //Grabbing the players
+  const player1 = $("#p1Name");
+  const player2 = $("#p2Name");
+
+  if (chosenPlayer1) {
+    player1.val(chosenPlayer1);
+  }
+
+  if (chosenPlayer2) {
+    player2.val(chosenPlayer2);
+  }
+
+  let currentSelector = "P1";
+
+  if (chosenPlayer1 && !chosenPlayer2) {
+    currentSelector = "P2";
+  }
+
+  //Grabbing the players panel for identifying which player's turn is it
+  const player1Panel = $("#player-panel-1");
+  const player2Panel = $("#player-panel-2");
+  if (currentSelector == "P1") {
+    player1Panel.css("border", "3px solid #ff5db8");
+    player2Panel.css("border", "1px solid gaey");
+  } else {
+    player2Panel.css("border", "3px solid #ff5db8");
+  }
+}
