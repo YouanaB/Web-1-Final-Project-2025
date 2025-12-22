@@ -1,5 +1,6 @@
 "use strict";
 import { fetchDisneyCharacters } from "../../services/disney-character-api.js";
+
 const characterID = [112];
 
 function renderCharacter(fetchedCharacter) {
