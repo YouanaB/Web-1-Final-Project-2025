@@ -21,7 +21,6 @@
       <div class="player-label" id="player-label-1">Player 1</div>
       <div class="player-circle" id="player-circle-1">P1</div>
 
-      <!-- Player 1 Panel -->
       <div class="slot-frame character-card" id="player-panel-1">
         <div class="slot-label" id="slot-label-1">PLAYER 1</div>
 
@@ -36,8 +35,9 @@
         <div class="character-name">
           Name: <input type="text" id="p1Name" placeholder="Enter Name" />
         </div>
+
         <div class="character-name">
-          Total Points: <span id="player1Points">0</span>
+          Total Points: <span id="player1Points"></span>
         </div>
       </div>
     </div>
@@ -47,7 +47,6 @@
       <div class="player-label" id="player-label-2">Player 2</div>
       <div class="player-circle" id="player-circle-2">P2</div>
 
-      <!-- Player 2 Panel -->
       <div class="slot-frame character-card" id="player-panel-2">
         <div class="slot-label" id="slot-label-2">PLAYER 2</div>
 
@@ -62,8 +61,9 @@
         <div class="character-name">
           Name: <input type="text" id="p2Name" placeholder="Enter Name" />
         </div>
+
         <div class="character-name">
-          Total Points: <span id="player2Points">0</span>
+          Total Points: <span id="player2Points"></span>
         </div>
       </div>
     </div>
@@ -77,11 +77,18 @@
 
       <div class="image-section">
         <p class="label image-label" id="image-label">Character Image 📸🖼️:</p>
+
         <div id="image-placeholder" class="image-placeholder"></div>
+
+        <!-- NEXT CHARACTER IMAGE BUTTON -->
+        <button id="nextBtn" class="next-btn" disabled>
+          Next Character Image
+        </button>
       </div>
 
       <div class="guess-section">
         <p class="label" id="guess-label">Guess the character 🎭🍿:</p>
+
         <div class="answers">
           <button class="answer-btn" id="answer-btn-1"></button>
           <button class="answer-btn" id="answer-btn-2"></button>

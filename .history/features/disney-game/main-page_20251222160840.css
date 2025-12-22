@@ -1,0 +1,213 @@
+/* ====== Page Background ====== */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #e6c2f5;
+  font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
+}
+
+/* ====== Player Wrapper & Panels ====== */
+.player-wrapper {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.player-wrapper.left {
+  top: 20px;
+  left: 20px;
+}
+
+.player-wrapper.right {
+  top: 20px;
+  right: 20px;
+}
+
+/* Player Label above Circle */
+.player-label {
+  font-weight: bold;
+  font-size: 18px; /* bigger font */
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* Player Circle */
+.player-circle {
+  width: 60px; /* bigger circle */
+  height: 60px;
+  background-color: #8a5bd6;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px; /* spacing from panel */
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* ====== Character Card / Panel ====== */
+.character-card {
+  background: #f7e2f1;
+  border: 2px solid #fff;
+  border-radius: 10px;
+  width: 260px; /* increased width */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  transition: all 0.2s ease;
+  padding-bottom: 15px;
+}
+
+.character-card:hover {
+  transform: scale(1.05);
+  border-color: #ff80c0;
+  box-shadow: 0 6px 18px rgba(255, 128, 192, 0.4);
+  cursor: pointer;
+}
+
+/* Card Header Label */
+.slot-label {
+  background-color: #e8b6d6;
+  width: 100%;
+  text-align: center;
+  font-weight: bold;
+  padding: 8px 0; /* bigger header */
+  border-bottom: 2px solid #fff;
+  font-size: 18px;
+}
+
+/* Character Image */
+.character-image {
+  width: 95%; /* larger image */
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #f4cfe3, #eeb7d6);
+  margin: 15px 0;
+}
+
+.character-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 8px;
+}
+
+/* Character Info (Name / Points) */
+.character-name {
+  width: 95%;
+  text-align: center;
+  font-size: 16px; /* bigger font */
+  font-weight: bold;
+  padding: 10px 0;
+  border-top: 1px solid #fff;
+  background-color: #f2d3e6;
+}
+
+/* Name Input */
+.character-name input {
+  width: 90%;
+  padding: 8px;
+  font-size: 16px; /* bigger input */
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+.character-name input:focus {
+  outline: none;
+  border-color: #8a5bd6;
+  box-shadow: 0 0 5px rgba(138, 91, 214, 0.5);
+}
+
+/* ====== Main White Game Box ====== */
+.game-container {
+  background-color: white;
+  width: 720px;
+  min-height: 650px;
+  margin: 80px auto;
+  padding: 40px;
+  border-radius: 8px;
+}
+
+/* Title */
+.game-container h1 {
+  text-align: center;
+  color: #c2185b;
+  margin-bottom: 50px;
+}
+
+/* Image Section */
+.image-section {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 90px;
+}
+
+.image-label {
+  font-size: 20px;
+  white-space: nowrap;
+  margin: 0;
+  line-height: 1;
+}
+
+/* Image Placeholder */
+.image-placeholder {
+  width: 240px;
+  height: 280px;
+  background-color: #d9d9d9;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Guess Section */
+.guess-section {
+  margin-top: 20px;
+}
+
+.label {
+  font-size: 20px;
+}
+
+/* Answer Buttons */
+.answers {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+}
+
+.answer-btn {
+  width: 150px;
+  height: 40px;
+  background-color: #d9d9d9;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.answer-btn:hover {
+  background-color: #bfbfbf;
+}
+
+.next-btn {
+  background-color: #8f8fd3;
+  color: black;
+  border: none;
+  padding: 15px 25px;
+  font-size: 18px;
+  cursor: pointer;
+  font-family: "Comic Sans MS", "Segoe UI", sans-serif;
+  font-weight: bold;
+}
+
+.next-btn:hover {
+  background-color: #7a7ac2;
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Disney Character Guessing Game</title>
+
+    <link rel="stylesheet" href="./main-page.css" />
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+
+    <script defer type="module" src="./main-page.js"></script>
+  </head>
+
+  <body>
+    <!-- PLAYER 1 -->
+    <div class="player-wrapper left" id="player-wrapper-1">
+      <div class="player-label" id="player-label-1">Player 1</div>
+      <div class="player-circle" id="player-circle-1">P1</div>
+
+      <div class="slot-frame character-card" id="player-panel-1">
+        <div class="slot-label" id="slot-label-1">PLAYER 1</div>
+
+        <div class="character-image" id="character-image-1">
+          <img
+            id="p1Image"
+            src="./assets/Stitch.jpg"
+            alt="Player 1 Character"
+          />
+        </div>
+
+        <div class="character-name">
+          Name: <input type="text" id="p1Name" placeholder="Enter Name" />
+        </div>
+
+        <div class="character-name">
+          Total Points: <span id="player1Points"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PLAYER 2 -->
+    <div class="player-wrapper right" id="player-wrapper-2">
+      <div class="player-label" id="player-label-2">Player 2</div>
+      <div class="player-circle" id="player-circle-2">P2</div>
+
+      <div class="slot-frame character-card" id="player-panel-2">
+        <div class="slot-label" id="slot-label-2">PLAYER 2</div>
+
+        <div class="character-image" id="character-image-2">
+          <img
+            id="p2Image"
+            src="./assets/Red-Panda.avif"
+            alt="Player 2 Character"
+          />
+        </div>
+
+        <div class="character-name">
+          Name: <input type="text" id="p2Name" placeholder="Enter Name" />
+        </div>
+
+        <div class="character-name">
+          Total Points: <span id="player2Points"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN GAME -->
+    <div class="game-container">
+      <h1>
+        Start playing the Disney<br />
+        Character Guessing Game!
+      </h1>
+
+      <div class="image-section">
+        <p class="label image-label" id="image-label">Character Image 📸🖼️:</p>
+
+        <div id="image-placeholder" class="image-placeholder"></div>
+
+        <!-- NEXT CHARACTER IMAGE BUTTON -->
+        <button id="nextBtn" class="next-btn" disabled>
+          Next Character Image
+        </button>
+      </div>
+
+      <div class="guess-section">
+        <p class="label" id="guess-label">Guess the character 🎭🍿:</p>
+
+        <div class="answers">
+          <button class="answer-btn" id="answer-btn-1"></button>
+          <button class="answer-btn" id="answer-btn-2"></button>
+          <button class="answer-btn" id="answer-btn-3"></button>
+          <button class="answer-btn" id="answer-btn-4"></button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
