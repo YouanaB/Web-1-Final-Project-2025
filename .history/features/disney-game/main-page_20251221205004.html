@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Disney Character Guessing Game</title>
+
+    <link rel="stylesheet" href="./main-page.css" />
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+
+    <script defer type="module" src="./main-page.js"></script>
+  </head>
+
+  <body>
+    <!-- Player 1 Container -->
+    <div class="player-container left">
+      <div class="player-info">
+        <span>Player 1</span>
+        <div class="player-circle">P1</div>
+      </div>
+
+      <!-- Box UNDER Player 1 -->
+      <div class="points-box">
+        <span class="points-label">Total Points</span>
+        <span class="points-value" id="player1Points">0</span>
+      </div>
+    </div>
+
+    <!-- Player 2 Container -->
+    <div class="player-container right">
+      <div class="player-info">
+        <span>Player 2</span>
+        <div class="player-circle">P2</div>
+      </div>
+
+      <!-- Box UNDER Player 2 -->
+      <div class="points-box">
+        <span class="points-label">Total Points</span>
+        <span class="points-value" id="player2Points">0</span>
+      </div>
+    </div>
+
+    <!-- Main Game Box -->
+    <div class="game-container">
+      <h1>
+        Start playing the Disney<br />
+        Character Guessing Game!
+      </h1>
+
+      <!-- Character Image Section -->
+      <div class="image-section">
+        <p class="label image-label">Character Image 📸🖼️:</p>
+
+        <div id="image-placeholder" class="image-placeholder">
+          <!-- Image from API will appear here -->
+        </div>
+      </div>
+
+      <!-- Guess Section -->
+      <div class="guess-section">
+        <p class="label">Guess the character 🎭🍿:</p>
+
+        <div class="answers">
+          <button class="answer-btn"></button>
+          <button class="answer-btn"></button>
+          <button class="answer-btn"></button>
+          <button class="answer-btn"></button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
