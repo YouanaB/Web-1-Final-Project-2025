@@ -4,6 +4,12 @@
     <meta charset="UTF-8" />
     <title>Disney Character Guessing Game</title>
     <link rel="stylesheet" href="./main-page.css" />
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <script defer type="module" src="./main-page.js"></script>
   </head>
   <body>
     <!-- Player 1 -->
@@ -29,7 +35,7 @@
       <div class="image-section">
         <p class="label image-label">Character Image 📸🖼️:</p>
 
-        <div class="image-placeholder">
+        <div id="image-placeholder" class="image-placeholder">
           <!-- Image from API will appear here -->
         </div>
       </div>
