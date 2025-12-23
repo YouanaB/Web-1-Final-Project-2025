@@ -3,33 +3,7 @@ import { fetchDisneyCharacters } from "../../services/disney-character-api.js";
 
 //Game variables
 
-//Only fetching 10 characters image
-//const characterID = [112, 16, 18, 45, 7, 12, 36, 139, 152, 181];
-
-//Grabbing the answer buttons
-const buttonAnswer1 = $("#answer-btn-1");
-const buttonAnswer2 = $("#answer-btn-2");
-const buttonAnswer3 = $("#answer-btn-3");
-const buttonAnswer4 = $("#answer-btn-4");
-
-let currentSelector = "P1";
-
-let currentIndex = 0;
-let player1Score = 0;
-let player2Score = 0;
-
-//Storing the players
-const chosenPlayer1 = localStorage.getItem("player1");
-const chosenPlayer2 = localStorage.getItem("player2");
-
-//Grabbing the players
-const player1 = $("#p1Name");
-const player2 = $("#p2Name");
-
-//Grabbing the players panel for identifying which player's turn is it
-const player1Panel = $("#player-panel-1");
-const player2Panel = $("#player-panel-2");
-
+//My API Disney Character Array
 const characterQuestion = [
   {
     id: 112,
@@ -94,6 +68,31 @@ const characterQuestion = [
   },
 ];
 
+//Grabbing the answer buttons
+const buttonAnswer1 = $("#answer-btn-1");
+const buttonAnswer2 = $("#answer-btn-2");
+const buttonAnswer3 = $("#answer-btn-3");
+const buttonAnswer4 = $("#answer-btn-4");
+const buttons = $(".answer-btn");
+
+//Variable that holds the current player value
+let currentSelector = "P1";
+
+let currentIndex = 0;
+let player1Score = 0;
+let player2Score = 0;
+
+//Grabbing the players
+const player1 = $("#p1Name");
+const player2 = $("#p2Name");
+
+//Grabbing the players panel for identifying which player's turn is it
+const player1Panel = $("#player-panel-1");
+const player2Panel = $("#player-panel-2");
+
+/*
+ * The renderCharacter function fetches the desired character images from the disney character API.
+ */
 function renderCharacter(fetchedCharacter) {
   const character = fetchedCharacter.data;
   return `<div class="image-placeholder">
@@ -101,6 +100,9 @@ function renderCharacter(fetchedCharacter) {
         </div>`;
 }
 
+/*
+ * The renderPage function retrieves the images from the API and displays the images.
+ */
 function renderPage() {
   fetchDisneyCharacters(characterQuestion[currentIndex].id).then(
     (fetchedCharacter) => {
@@ -111,8 +113,12 @@ function renderPage() {
   );
 }
 
+/*
+ * The updatePlayerPanel function is used to inform the user which player is playing.
+ * If the current player is player 1 then the player's panel will be highlighted in pink and the player 2's panel will have dashed border lines.
+ */
 function updatePlayerPanel() {
-  if (currentSelector == "P1") {
+  if (currentSelector === "P1") {
     player1Panel.css("border", "3px solid #ff5db8");
     player2Panel.css("border", "1px dashed black");
   } else {
@@ -120,7 +126,15 @@ function updatePlayerPanel() {
     player1Panel.css("border", "1px dashed black");
   }
 }
+
+/*
+ * The playerHandling function initializes the players.
+ */
 function playerHandling() {
+  //Storing the players
+  const chosenPlayer1 = localStorage.getItem("player1");
+  const chosenPlayer2 = localStorage.getItem("player2");
+
   if (chosenPlayer1) {
     player1.val(chosenPlayer1);
   }
@@ -134,6 +148,10 @@ function playerHandling() {
   }
 }
 
+/*
+ * The getNextImage function retrieves the next image and updates the image placeholder using the renderPage().
+ * It also updates the button text for the character name options.
+ */
 function getNextImage(index) {
   renderPage();
   const currentImage = characterQuestion[index];
@@ -143,17 +161,23 @@ function getNextImage(index) {
   buttonAnswer4.text(currentImage.options[3]);
 }
 
+/*
+ * The checkAnswer function is responsible for verifying the correct answer that the user chooses.
+ * If the user chooses the correct answer then the button turns green otherwise it stays the same.
+ * Each player's score will be updated in each of the player panel depending on whether or not they got the correct answer.
+ * A timer has been set to reset the button color for the next player.
+ */
 function checkAnswer() {
   const chosenAnswer = $(this).text();
   const correctAnswer = characterQuestion[currentIndex].correctOption;
 
-  if (chosenAnswer == correctAnswer) {
+  if (chosenAnswer === correctAnswer) {
+    $(this).css("background-color", "green");
     if (currentSelector === "P1") {
-      player1Score = player1Score + 10;
-
+      player1Score = player1Score + 1;
       $("#player1Points").text(player1Score);
     } else {
-      player2Score = player2Score + 10;
+      player2Score = player2Score + 1;
       $("#player2Points").text(player2Score);
     }
   }
@@ -163,14 +187,21 @@ function checkAnswer() {
     currentSelector = "P1";
   }
 
-  currentIndex = currentIndex + 1;
-  if (currentIndex < characterQuestion.length) {
-    getNextImage(currentIndex);
-  } else {
-    gameOver();
-  }
+  setTimeout(() => {
+    currentIndex = currentIndex + 1;
+    if (currentIndex < characterQuestion.length) {
+      getNextImage(currentIndex);
+      buttons.css("background-color", "#d9d9d9");
+    } else {
+      gameOver();
+    }
+  }, 300);
 }
 
+/*
+ * The guessingGamePlay function uses the getNextImage function to get the image of the current fetched image.
+ * It also adds the click event on the buttons.
+ */
 function guessingGamePlay() {
   getNextImage(currentIndex);
 
@@ -179,16 +210,20 @@ function guessingGamePlay() {
   buttonAnswer3.on("click", checkAnswer);
   buttonAnswer4.on("click", checkAnswer);
 }
+
+/*
+ * The gameOver function displays an alert saying which player won otherwise it is a tie.
+ */
 function gameOver() {
   if (player1Score > player2Score) {
     alert("Game over! 🎉 Player 1 wins");
-  } else {
+  } else if (player1Score < player2Score) {
     alert(" Game over! 🎉 Player 2 wins");
+  } else {
+    alert(" Game over! 🎉 It is a tie");
   }
 }
 
+//Calling the required functions for the game play
 playerHandling();
 guessingGamePlay();
-
-//Resource:
-//https://dev.to/sulaimonolaniran/building-a-simple-quiz-with-html-css-and-javascript-4elp
