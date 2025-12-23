@@ -224,6 +224,10 @@ function gameOver() {
   }
 }
 
+$("#previous-page").on("click", () => {
+  window.history.back();
+});
+
 //Calling the required functions for the game play
 playerHandling();
 guessingGamePlay();
