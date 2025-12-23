@@ -12,6 +12,9 @@ Project bio
 
 **👉 Live Site:** https://youanab.github.io/Web-1-Final-Project-2025/
 
+Implementation Reasoning:
+- I chose to add the game implementation to a folder called "disney-game" to keep the game logic easier to manage in one folder. Also, I did that to keep every implementation done throughout the semester separate for better organization.
+
 ## Resources 🔗
 
 API:
@@ -26,3 +29,4 @@ Additional Resources:
 
 - [Link to my inspirational Disney World pictures](https://ca.pinterest.com/search/pins/?q=disney&rs=typed)
 - [Link to Disney API Documentation](https://disneyapi.dev/docs/)
+- [Main Game Implementation Resource](https://dev.to/sulaimonolaniran/building-a-simple-quiz-with-html-css-and-javascript-4elp)
