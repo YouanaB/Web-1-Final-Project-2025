@@ -1,32 +1,65 @@
-# Web-1-Final-Project-2025
-web 1 final project at JAC
+# My Disney World ✨🏰
 
-# Project Name: My Disney World
+An API-powered web project inspired by the magical world of Disney.
 
-> December 2025
+**Live Website:** [Visit My Disney World](https://youanab.github.io/Web-1-Final-Project-2025/)
 
-## Chosen Option For Project:
-- For the creative spirits: You can call any API you want and design an interface around it.
+**Project Date:** December 2025
 
-Project bio
+## 🌟 About the Project
 
-**👉 Live Site:** https://youanab.github.io/Web-1-Final-Project-2025/
+My Disney World is a web development project created as part of the Web 1 final project at John Abbott College.
 
-Implementation Reasoning:
-- I chose to add the game implementation to a folder called "disney-game" to keep the game logic easier to manage in one folder. Also, I did that to keep every implementation done throughout the semester separate for better organization.
+The project was developed under the creative option, which allowed students to choose an API and build a user interface around it. I chose the Disney API to create a website inspired by Disney and its characters.
 
-## Resources 🔗
+The goal was to combine API integration with interface design, creating a themed web experience while applying the web development concepts learned throughout the semester.
 
-API:
+## 🎯 Project Objectives
 
-- [Link to your chosen API](https://api.disneyapi.dev/character)
+- Integrate an external API into a web project.
+- Retrieve and work with data from the Disney API.
+- Design an interface around a chosen theme.
+- Apply web development concepts learned throughout the semester.
+- Organize the implementation to keep the project maintainable.
 
-Design Plans:
+## 🔗 API Integration
 
-- [Link to your Figma Designs](https://www.figma.com/design/4zFUm71fV3KVFuaXbUGgZu/Web-1---Fall-2025---2468641?node-id=1-5723&p=f&t=gHrJaV9GC7EyGFNQ-0)
+The project uses the Disney API to access Disney character data.
 
-Additional Resources:
+- **API Endpoint:** [Disney Characters API](https://api.disneyapi.dev/character)
+- **Documentation:** [Disney API Documentation](https://disneyapi.dev/docs/)
 
-- [Link to my inspirational Disney World pictures](https://ca.pinterest.com/search/pins/?q=disney&rs=typed)
-- [Link to Disney API Documentation](https://disneyapi.dev/docs/)
-- [Main Game Implementation Resource](https://dev.to/sulaimonolaniran/building-a-simple-quiz-with-html-css-and-javascript-4elp)
+The API was selected to provide Disney-related data for the website and serve as the foundation for the project's implementation.
+
+## 🎨 Design and Planning
+
+Before implementing the project, I created design plans to organize the website's visual direction and structure.
+
+- **Figma Designs:** [View Project Designs](https://www.figma.com/design/4zFUm71fV3KVFuaXbUGgZu/Web-1---Fall-2025---2468641?node-id=1-5723&p=f&t=gHrJaV9GC7EyGFNQ-0)
+- **Visual Inspiration:** [Disney Inspiration on Pinterest](https://ca.pinterest.com/search/pins/?q=disney&rs=typed)
+
+## 🏗️ Implementation
+
+The project includes a separate `disney-game` folder for the game implementation.
+
+I chose this structure to keep the game logic organized and separate from the other implementations completed throughout the semester. This made the project easier to navigate and maintain.
+
+## 📚 Learning Outcomes
+
+Working on this project provided an opportunity to:
+
+- Practice integrating and working with an external API.
+- Understand how API data can be used in a web application.
+- Apply interface design principles.
+- Organize project files and implementation logic.
+- Combine creativity and technical problem-solving in a web development project.
+
+## ▶️ Live Demo
+
+Explore the completed project:
+
+**[My Disney World — Live Website](https://youanab.github.io/Web-1-Final-Project-2025/)**
+
+---
+
+*Created as part of the Web 1 Final Project — December 2025.*
